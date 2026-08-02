@@ -1,0 +1,118 @@
+{
+  "dataset": "gita_psychology_modern_work_sft_306.jsonl",
+  "example_count": 306,
+  "design": "18 broad Bhagavad Gita thematic arcs x 17 modern life/work contexts",
+  "answer_style": "Modern psychology and coaching language; no scripture quotes; no verse citations; no devotional or religious phrasing unless user asks.",
+  "copyright_note": "Synthetic examples only; no copied translation text.",
+  "themes": [
+    {
+      "chapter": 1,
+      "theme": "moral confusion and emotional overwhelm",
+      "modern_psychology_bridge": "emotional labeling, grounding, and values clarification"
+    },
+    {
+      "chapter": 2,
+      "theme": "steady identity beyond success and failure",
+      "modern_psychology_bridge": "cognitive defusion and self-worth separation"
+    },
+    {
+      "chapter": 3,
+      "theme": "disciplined action without clinging to results",
+      "modern_psychology_bridge": "process orientation and behavioral activation"
+    },
+    {
+      "chapter": 4,
+      "theme": "learning, mentorship, and wise action",
+      "modern_psychology_bridge": "metacognition and growth mindset"
+    },
+    {
+      "chapter": 5,
+      "theme": "inner freedom while still participating in life",
+      "modern_psychology_bridge": "self-regulation and reward-loop awareness"
+    },
+    {
+      "chapter": 6,
+      "theme": "mind training and consistency",
+      "modern_psychology_bridge": "attention training, habit formation, and self-compassion"
+    },
+    {
+      "chapter": 7,
+      "theme": "seeing the deeper need beneath surface desire",
+      "modern_psychology_bridge": "needs awareness and motivational interviewing"
+    },
+    {
+      "chapter": 8,
+      "theme": "impermanence and remembering what matters",
+      "modern_psychology_bridge": "meaning-making and priority setting"
+    },
+    {
+      "chapter": 9,
+      "theme": "sincerity and meaning in ordinary effort",
+      "modern_psychology_bridge": "gratitude and self-transcendent motivation"
+    },
+    {
+      "chapter": 10,
+      "theme": "awe, strengths, and learning from excellence",
+      "modern_psychology_bridge": "strengths-based reflection and appreciative learning"
+    },
+    {
+      "chapter": 11,
+      "theme": "humility before complexity",
+      "modern_psychology_bridge": "tolerance of uncertainty and perspective-taking"
+    },
+    {
+      "chapter": 12,
+      "theme": "emotional maturity in relationships",
+      "modern_psychology_bridge": "compassion, secure relating, and emotional regulation"
+    },
+    {
+      "chapter": 13,
+      "theme": "self-observation and witness awareness",
+      "modern_psychology_bridge": "mindfulness and observing self"
+    },
+    {
+      "chapter": 14,
+      "theme": "changing mental states and energy patterns",
+      "modern_psychology_bridge": "state tracking and behavioral design"
+    },
+    {
+      "chapter": 15,
+      "theme": "returning to what is essential",
+      "modern_psychology_bridge": "values hierarchy and digital minimalism"
+    },
+    {
+      "chapter": 16,
+      "theme": "character, restraint, and constructive leadership",
+      "modern_psychology_bridge": "impulse control and prosocial leadership"
+    },
+    {
+      "chapter": 17,
+      "theme": "quality of motive, speech, and discipline",
+      "modern_psychology_bridge": "motivation quality and communication hygiene"
+    },
+    {
+      "chapter": 18,
+      "theme": "integration, commitment, and whole-hearted action",
+      "modern_psychology_bridge": "acceptance and commitment, identity integration"
+    }
+  ],
+  "modern_contexts": [
+    "career purpose",
+    "promotion anxiety",
+    "burnout",
+    "manager conflict",
+    "layoff fear",
+    "imposter syndrome",
+    "procrastination",
+    "workplace comparison",
+    "ethical dilemma",
+    "leadership pressure",
+    "remote work loneliness",
+    "startup failure",
+    "money stress",
+    "relationship conflict",
+    "social media validation",
+    "career pivot",
+    "productivity pressure"
+  ]
+}
