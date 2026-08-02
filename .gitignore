@@ -1,0 +1,4 @@
+﻿models/
+outputs/
+.cache/
+.ipynb_checkpoints/
